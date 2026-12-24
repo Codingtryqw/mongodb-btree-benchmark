@@ -1,0 +1,76 @@
+Source: Archived console output copied from Google Docs (verbatim; original VS Code terminal screenshot not captured)
+Note: TARGET HAS TO CHANGED TO N OF THE LAST
+
+Successfully inserted 100 documents into MongoDB!
+Search time: 13.104 ms
+Search time: 12.314 ms
+Search time: 13.360 ms
+Search time: 11.887 ms
+Search time: 12.482 ms
+The average elapsed: 12.629
+Indexed Search time: 13.594 ms
+Indexed Search time: 17.266 ms
+Indexed Search time: 13.066 ms
+Indexed Search time: 12.037 ms
+Indexed Search time: 12.285 ms
+The average index elapsed: 13.650
+
+
+Successfully inserted 1000 documents into MongoDB!
+Search time: 13.214 ms
+Search time: 14.558 ms
+Search time: 11.663 ms
+Search time: 13.633 ms
+Search time: 12.271 ms
+The average elapsed: 13.068
+Indexed Search time: 13.254 ms
+Indexed Search time: 11.647 ms
+Indexed Search time: 14.827 ms
+Indexed Search time: 11.404 ms
+Indexed Search time: 11.292 ms
+The average index elapsed: 12.485
+
+
+Successfully inserted 20000 documents into MongoDB!
+Search time: 36.709 ms
+Search time: 56.448 ms
+Search time: 50.329 ms
+Search time: 30.146 ms
+Search time: 25.011 ms
+The average elapsed: 39.728
+Indexed Search time: 13.414 ms
+Indexed Search time: 12.482 ms
+Indexed Search time: 12.657 ms
+Indexed Search time: 12.735 ms
+Indexed Search time: 12.254 ms
+The average index elapsed: 12.708
+
+
+Successfully inserted 50000 documents into MongoDB!
+Search time: 411.618 ms
+Search time: 171.248 ms
+Search time: 196.576 ms
+Search time: 122.360 ms
+Search time: 88.586 ms
+The average elapsed: 198.078
+Indexed Search time: 15.382 ms
+Indexed Search time: 11.664 ms
+Indexed Search time: 16.116 ms
+Indexed Search time: 11.623 ms
+Indexed Search time: 13.242 ms
+The average index elapsed: 13.605
+
+
+Unindexed insert time: 6133.238 ms
+Unindexed insert time: 3995.360 ms
+Unindexed insert time: 1296.880 ms
+Unindexed insert time: 1296.019 ms
+Unindexed insert time: 3284.040 ms
+The average unindexed insert time: 3201.108.ms
+Index insert time: 6281.420 ms
+Index insert time: 2788.135 ms
+Index insert time: 1301.726 ms
+Index insert time: 6219.460 ms
+Index insert time: 5967.714 ms
+The average indexed insert time: 4511.691.ms
+
