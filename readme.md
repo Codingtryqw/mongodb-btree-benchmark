@@ -1,9 +1,10 @@
 # MongoDB Atlas B+-Tree Indexing Benchmark (SEG2102)
 
-Scripts used to test MongoDB Atlas connectivity and compare unindexed vs. B+-Tree indexed bulk insert performance (`pymongo`, 5-run averages).
+Scripts used to test MongoDB Atlas connectivity and compare unindexed vs. B+-Tree indexed read latency and bulk insert performance (`pymongo`, 5-run averages).
 
 ## Files
 - `connection_test.py` — Atlas ping and basic read/write smoke test.
+- `benchmark_read.py` — 5-trial read-latency benchmark (`N = 100, 1,000, 20,000, 50,000`) comparing `COLLSCAN` vs. `IXSCAN` on `studentid`.
 - `benchmark_write.py` — 5-trial `insert_many` benchmark (`N = 10,000`) with and without a `studentid` index.
 - `.env.example` — Template for the `MONGODB_URI` environment variable.
 
@@ -13,5 +14,5 @@ Scripts used to test MongoDB Atlas connectivity and compare unindexed vs. B+-Tre
 
 ## Setup
 1. Install dependencies:
-   ```bash
+   ```text
    pip install pymongo
